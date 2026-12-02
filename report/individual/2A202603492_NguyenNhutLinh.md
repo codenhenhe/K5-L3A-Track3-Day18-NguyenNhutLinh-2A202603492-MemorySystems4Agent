@@ -4,8 +4,8 @@
 
 - **Họ và tên:** Nguyễn Nhựt Linh
 - **MSSV:** 2A202603492
-- **Link repo:** `https://github.com/codenhenhe/K5-L3A-Track3-Day18-NguyenNhutLinh-2A202603492-MemorySystems4Agent.git`
-- **Commit của code đã kiểm chứng.** `fab9df1fdb1654067011e421e7fe56078792d5dc`. `fab9df1` là mốc starter dùng để đối chiếu đề.
+- **Link repo:** [K5-L3A-Track3-Day18-NguyenNhutLinh-2A202603492-MemorySystems4Agent](https://github.com/codenhenhe/K5-L3A-Track3-Day18-NguyenNhutLinh-2A202603492-MemorySystems4Agent.git)
+- **Commit của code đã kiểm chứng.** [4706982](https://github.com/codenhenhe/K5-L3A-Track3-Day18-NguyenNhutLinh-2A202603492-MemorySystems4Agent/commit/4706982bafa3b34fb2b3682c1d923cce6be6511f)
 - **Môi trường thực tế:** Linux, Python `3.14.4`, virtualenv `.venv`
 - **Lệnh cài đặt và chạy kiểm chứng:**
   ```bash
