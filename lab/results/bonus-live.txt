@@ -1,0 +1,13 @@
+Provider: openrouter | Model: openai/gpt-4o-mini | live_mode=True
+
+=== OFFLINE ===
+Baseline (offline): Mình chưa có thông tin đó trong phiên trò chuyện hiện tại.
+Advanced (offline): Tên bạn là Minh Khôi. Nơi ở hiện tại của bạn là Huế. Nghề nghiệp hiện tại của bạn là MLOps engineer.
+Baseline tokens(s1+s2)=85, prompt=84, profile_bytes=0
+Advanced tokens(s1+s2)=96, prompt=163, profile_bytes=109
+
+=== LIVE ===
+Baseline (live): Xin lỗi, nhưng tôi không có thông tin về tên, nơi ở hay nghề nghiệp của bạn từ phiên trước. Bạn có thể cung cấp lại thông tin đó không?
+Advanced (live): Tên của bạn là Minh Khôi, bạn đang sống ở Huế và nghề nghiệp của bạn là MLOps engineer.
+Baseline tokens(s1+s2)=133, prompt=292, profile_bytes=0
+Advanced tokens(s1+s2)=113, prompt=1185, profile_bytes=106
